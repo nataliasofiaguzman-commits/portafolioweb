@@ -1,0 +1,157 @@
+:root{
+  --vino:#700045;
+  --rosado:#e8d9e3;
+}
+
+.header{
+  background:var(--vino);
+  padding:20px 0;
+}
+
+.logo{
+  height:55px;
+  filter:brightness(0) invert(1);
+}
+
+.nav-link{
+  color:#fff!important;
+  margin-left:15px;
+  transition:0.3s;
+}
+
+.nav-link:hover{
+  color:var(--rosado)!important;
+  transform:scale(1.1);
+}
+
+section{
+  padding:80px 0;
+}
+
+.bg-soft{
+  background:var(--rosado);
+}
+
+.texto-vino{
+  color:var(--vino);
+}
+
+.acerca-contenido{
+  max-width:800px;
+  margin:auto;
+}
+
+.foto-acerca{
+  max-width:220px;
+  margin:auto;
+  border-radius:20px;
+}
+
+.servicio-img{
+  border-radius:15px;
+  transition:0.3s;
+}
+
+.servicio-img:hover{
+  transform:scale(1.04);
+}
+
+.servicio-texto{
+  margin-top:20px;
+}
+
+
+.portfolio-carousel .item{
+  width:100%;
+  max-width:600px;
+  height:500px;
+
+  margin:auto;
+
+  border-radius:20px;       
+  overflow:hidden;         
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  background:transparent;
+}
+
+
+.portfolio-carousel .item img{
+  border-radius:20px;       
+  display:block;
+}
+
+
+.portfolio-carousel .item img.horizontal{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+
+.portfolio-carousel .item img.vertical{
+  max-height:100%;
+  width:auto;
+}
+
+
+.owl-nav button{
+  position:absolute;
+  top:50%;
+  transform:translateY(-50%);
+  background:var(--vino)!important;
+  color:#fff!important;
+  width:40px;
+  height:40px;
+  border-radius:50%;
+}
+
+.owl-prev{ left:-25px; }
+.owl-next{ right:-25px; }
+
+
+.contacto-info{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:10px;
+}
+
+.contacto-link{
+  color:var(--vino);
+  text-decoration:none;
+  transition:0.2s;
+}
+
+.contacto-link:hover{
+  transform:scale(1.08);
+}
+
+.contacto-link:active{
+  transform:scale(1.12);
+}
+
+.btn-vino{
+  background:var(--vino);
+  color:#fff;
+  border:none;
+  padding:12px 25px;
+  border-radius:10px;
+  transition:0.2s;
+}
+
+.btn-vino:hover{
+  transform:scale(1.08);
+}
+
+.btn-vino:active{
+  transform:scale(1.12);
+}
+
+.input-vino{
+  border:2px solid var(--vino);
+  border-radius:10px;
+}
